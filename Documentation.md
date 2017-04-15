@@ -1,4 +1,4 @@
-## KeyGen Library – KeyGen Documentation
+# KeyGen Library – KeyGen Documentation
 
 ### Parameters
 
