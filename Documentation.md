@@ -1,5 +1,7 @@
 # KeyGen Library – KeyGen Documentation
 
+*Updated for KeyGen Library v1.0.1*
+
 ### Parameters
 
 Parameter | | Type | Default
@@ -9,7 +11,7 @@ Parameter | | Type | Default
 `$lowercase` | Allow lowercase characters? | boolean | ✔ *true*
 `$uppercase` | Allow uppercase characters? | boolean | ✔ *true*
 `$special` | Allow special characters? | boolean | ❌ *false*
-`$redundancy` | Reuse already used characters? | boolean | ❌ *false*
+`$redundancy` | Reuse already used characters? | boolean | ✔ *true*
 
 ### Characters Sets
 
