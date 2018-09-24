@@ -8,5 +8,4 @@
 ## Want to know about the API?
 
 * See [how to use it](https://github.com/matiboux/KeyGen-Lib/wiki/API-Usage).
-and
 * See the [examples](https://github.com/matiboux/KeyGen-Lib/wiki/API-Examples).
