@@ -7,5 +7,5 @@
 
 ### API Docs
 
-* [API Usage](https://github.com/matiboux/KeyGen-Lib/wiki/API-Usage]()
+* [API Usage](https://github.com/matiboux/KeyGen-Lib/wiki/API-Usage)
 * [API Examples](https://github.com/matiboux/KeyGen-Lib/wiki/API-Examples)
